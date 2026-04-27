@@ -1,6 +1,24 @@
-# 🧭 Smart Campus Navigation — MERN + Leaflet
+# 🧭 Smart Campus Navigation 
 
-> DTI Week 2 Project — Full-stack campus navigation app built on the user personas, ideation board, and feature priority matrix.
+> DTI Project — MERN-stack campus navigation app built on the user personas, ideation board, and feature priority matrix.
+
+---
+
+## 🎨 Figma UI Design
+
+**🔗 Figma Link:** [View UI Design on Figma](https://www.figma.com/design/TCgXkSlrXpH0lRk4z2mDYJ/Untitled?node-id=0-1&t=rKnDbUubyFR89OGB-1)
+
+The Figma file contains the complete UI/UX design for the Smart Campus Navigation app, including:
+
+- **Map Screen** — Dark-themed interactive campus map layout with a left sidebar for search, location filters, and selected location detail panel. Custom pin icons are colour-coded by location type (lab, classroom, office, etc.).
+- **Locations Grid Screen** — Card-based browsable list of all campus locations with type badges, block/floor/room metadata, facility chips, and tag labels.
+- **User Personas Screen** — Visual persona cards for the three key DTI research users (Arjun Reddy, Lakshmi Devi, Dr. Priya Sharma), each with tabbed sections for Goals, Pain Points, Tech Comfort, and App Needs.
+- **Admin Panel Screen** — Form-based interface for adding new locations (name, type, block, floor, coordinates, facilities) and a data table for managing existing locations and map markers.
+- **Navigation Bar** — Sticky top navbar with the CampusNav brand, route links (Map / Locations / Personas / Admin), and DTI Week 2 badge.
+- **Color System** — Deep dark backgrounds (`#0c0c18`, `#14142a`, `#1a1a30`) with a purple accent (`#6c63ff`), teal highlights (`#00d4aa`), and type-specific accent colours per location category.
+- **Typography** — Syne (headings/brand) and DM Sans (body/UI) from Google Fonts for a modern, clean feel.
+
+> The Figma design was used as the visual reference while building the React frontend with CSS Modules, ensuring pixel-close alignment between the design and the running application.
 
 ---
 
@@ -131,4 +149,6 @@ Once both are running:
 - **Frontend**: React 18, React Router v6, React-Leaflet 4, Leaflet 1.9, Axios, CSS Modules
 - **Backend**: Express.js, Mongoose, MongoDB
 - **Map Tiles**: OpenStreetMap (dark-filtered via CSS)
+- **Design**: Figma ([view file](https://www.figma.com/design/TCgXkSlrXpH0lRk4z2mDYJ/Untitled?node-id=0-1&t=rKnDbUubyFR89OGB-1))
 - **Fonts**: Syne (headings) + DM Sans (body) from Google Fonts
+-
